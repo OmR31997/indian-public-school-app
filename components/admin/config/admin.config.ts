@@ -161,9 +161,9 @@ export const resources: Resource[] = [
     description: "School identity and configuration",
     icon: Settings,
     protected: true,
-    fields: ["key", "category", "value", "status", "createdAt", "updatedAt"],
+    fields: ["key", "category", "status", "updatedAt"],
     inputs: { key: "text", category: "select", value: "textarea", description: "textarea", status: "select" },
-    options: { category: ["Content", "Header", "Footer", "General"], status: ["Active", "Inactive"] },
+    options: { category: ["Content"], status: ["Active"] },
   },
   {
     key: "menu-items",

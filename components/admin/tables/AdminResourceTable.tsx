@@ -387,10 +387,6 @@ export const RESOURCE_FILTERS: Record<string, { label: string; key: string; opti
     },
     { label: "Event Type", key: "eventType", options: ["All", "Events", "Campus", "Sports", "Activities", "Hostel", "Arts", "Infrastructure", "Celebration", "Academic", "Achievements", "Competitions", "Empowerment", "Partners", "Awareness", "General", "Documents", "Settings", "Home", "Logos", "Icons", "Student", "Staff", "Videos", "Others"] },
   ],
-  "school-settings": [
-    { label: "Status", key: "status", options: ["All", "Active", "Inactive"] },
-    { label: "Category", key: "category", options: ["All", "Content", "Header", "Footer", "General"] },
-  ],
   users: [
     { label: "Status", key: "status", options: ["All", "ACTIVE", "INACTIVE", "SUSPENDED"] },
     { label: "Role", key: "role", options: ["All", "Super Admin", "Admin", "Sub Admin"] },
@@ -841,10 +837,7 @@ export function HeaderFooterSettingsCard({
     enabled: true,
   };
 
-  const siteDsItem = useMemo(() => items.find((i) => i.key === "site_datasource"), [items]);
-  const certItem = useMemo(() => items.find((i) => i.key === "certified_board"), [items]);
-  const trustItem = useMemo(() => items.find((i) => i.key === "trust_board"), [items]);
-  const partnerItem = useMemo(() => items.find((i) => i.key === "academic_partner"), [items]);
+  const siteDsItem = useMemo(() => items.find((i) => i.key === "site_datasource") || items[0], [items]);
 
   const [siteLogo, setSiteLogo] = useState({
     logoUrl: "/Settings/Logos/IPSLogo.png",
@@ -894,40 +887,22 @@ export function HeaderFooterSettingsCard({
       const certVal: any = homeIdentity.certified_board || dsVal.certified_board;
       if (certVal && typeof certVal === "object") {
         setCertifiedBoard((prev) => ({ ...prev, ...(certVal as object), enabled: certVal.enabled !== false }));
-      } else if (certItem?.value) {
-        let cVal: any = certItem.value;
-        if (typeof cVal === "string") { try { cVal = JSON.parse(cVal); } catch { } }
-        if (cVal && typeof cVal === "object") {
-          setCertifiedBoard((prev) => ({ ...prev, ...(cVal as object), enabled: cVal.enabled !== false }));
-        }
       }
 
       const trustVal: any = homeIdentity.trust_board || dsVal.trust_board;
       if (trustVal && typeof trustVal === "object") {
         setTrustBoard((prev) => ({ ...prev, ...(trustVal as object), enabled: trustVal.enabled !== false }));
-      } else if (trustItem?.value) {
-        let tVal: any = trustItem.value;
-        if (typeof tVal === "string") { try { tVal = JSON.parse(tVal); } catch { } }
-        if (tVal && typeof tVal === "object") {
-          setTrustBoard((prev) => ({ ...prev, ...(tVal as object), enabled: tVal.enabled !== false }));
-        }
       }
 
       const partnerVal: any = homeIdentity.academic_partner || dsVal.academic_partner;
       if (partnerVal && typeof partnerVal === "object") {
         setAcademicPartner((prev) => ({ ...prev, ...(partnerVal as object), enabled: partnerVal.enabled !== false }));
-      } else if (partnerItem?.value) {
-        let pVal: any = partnerItem.value;
-        if (typeof pVal === "string") { try { pVal = JSON.parse(pVal); } catch { } }
-        if (pVal && typeof pVal === "object") {
-          setAcademicPartner((prev) => ({ ...prev, ...(pVal as object), enabled: pVal.enabled !== false }));
-        }
       }
     };
 
     loadFullSettings();
     return () => { isMounted = false; };
-  }, [siteDsItem, certItem, trustItem, partnerItem]);
+  }, [siteDsItem]);
 
   const saveSettings = async () => {
     if (!token) {
@@ -2255,13 +2230,13 @@ export function ResourceView({
           <h2 className="font-display text-3xl font-bold text-[#102a4c]">{resource.label}</h2>
           <p className="mt-1 text-slate-500">{resource.description}</p>
         </div>
-        {/* Create new control - commented out for reviews page */}
-        {canCreate && resource.key !== "reviews" && (
+        {/* Create new control - commented out for reviews and school-settings (single record only) */}
+        {canCreate && resource.key !== "reviews" && resource.key !== "school-settings" && (
           <button
             onClick={onCreate}
             className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#1a5d9c] px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-blue-900/15 transition hover:bg-[#124c81] cursor-pointer"
           >
-            <Plus size={17} /> {resource.key === "school-settings" ? "Add / Edit Setting" : `Add ${resource.label.endsWith("s") ? resource.label.slice(0, -1) : resource.label}`}
+            <Plus size={17} /> Add {resource.label.endsWith("s") ? resource.label.slice(0, -1) : resource.label}
           </button>
         )}
       </div>
@@ -2976,12 +2951,12 @@ export function ResourceView({
                                   <Pencil size={16} />
                                 </button>
                               )}
-                              {canDelete && (
-                                (isSuperUser || (resource.key === "school-settings" && item.key === "site_datasource")) ? (
+                              {canDelete && resource.key !== "school-settings" && (
+                                isSuperUser ? (
                                   <button
                                     disabled
                                     className="rounded-lg p-2 text-slate-300 cursor-not-allowed"
-                                    title={resource.key === "school-settings" ? "Core site datasource setting cannot be deleted" : "Super Admin accounts cannot be deleted"}
+                                    title="Super Admin accounts cannot be deleted"
                                   >
                                     <Lock size={16} />
                                   </button>
