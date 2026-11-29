@@ -2895,6 +2895,22 @@ export function ResourceView({
                             );
                           }
 
+                          if (
+                            field === "key" &&
+                            (item[field] === "site_datasource" ||
+                              String(item[field]).toLowerCase() === "site_datasource" ||
+                              formatted === "Home")
+                          ) {
+                            return (
+                              <td key={field} className="max-w-[240px] px-5 py-4 text-sm font-bold text-[#102a4c]">
+                                <span className="inline-flex items-center gap-1.5 rounded-xl bg-blue-50/90 border border-blue-200/80 px-3 py-1 text-xs font-bold text-[#1a5d9c] shadow-2xs">
+                                  <span className="h-2 w-2 rounded-full bg-[#1a5d9c]" />
+                                  Home
+                                </span>
+                              </td>
+                            );
+                          }
+
                           return (
                             <td key={field} className="max-w-[220px] px-5 py-4 text-sm text-slate-600">
                               <span
@@ -2937,7 +2953,7 @@ export function ResourceView({
                               <button
                                 onClick={() => setDetailItem(item)}
                                 className="rounded-lg p-2 text-slate-400 transition hover:bg-blue-50 hover:text-[#1a5d9c] cursor-pointer"
-                                title={item.key === "site_datasource" ? "Preview complete home site layout" : "View details"}
+                                title={item.key === "site_datasource" ? "Preview complete Home layout" : "View details"}
                               >
                                 <Eye size={16} />
                               </button>
