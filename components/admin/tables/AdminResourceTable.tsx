@@ -2209,6 +2209,7 @@ export function ResourceView({
 
   // Debounced live search: auto-searches after 450ms of user typing without breaking input flow
   useEffect(() => {
+    if (resource.key === "school-settings") return;
     const activeSearch = (query.search || "").trim();
     const currentInput = localSearch.trim();
 
@@ -2221,7 +2222,7 @@ export function ResourceView({
     }, 450);
 
     return () => clearTimeout(timer);
-  }, [localSearch, query.search, handleSearchSubmit]);
+  }, [localSearch, query.search, handleSearchSubmit, resource.key]);
 
   return (
     <div>
@@ -2295,41 +2296,44 @@ export function ResourceView({
             })}
           </div>
 
-          {/* Right: Search Box & View Mode Toggle */}
-          <div className="flex items-center gap-2.5 shrink-0 self-stretch sm:self-auto justify-between sm:justify-end">
-            <div className="relative flex-1 sm:w-64 sm:flex-initial">
-              <input
-                type="text"
-                value={localSearch}
-                onChange={(e) => setLocalSearch(e.target.value)}
-                onKeyDown={(e) => {
-                  if (e.key === "Enter") {
-                    e.preventDefault();
-                    void handleSearchSubmit();
-                  }
-                }}
-                placeholder={`Search ${resource.label.toLowerCase()}...`}
-                className="w-full rounded-xl border border-slate-200 bg-white pl-9 pr-8 py-1.5 text-xs outline-none shadow-2xs transition-all focus:border-[#1a5d9c] focus:ring-1 focus:ring-[#1a5d9c]/30"
-              />
-              <button
-                type="button"
-                onClick={() => handleSearchSubmit()}
-                className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-[#1a5d9c] transition cursor-pointer"
-                title="Search"
-              >
-                <Search size={14} />
-              </button>
-              {localSearch && (
-                <button
-                  type="button"
-                  onClick={handleClearSearch}
-                  className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-0.5 rounded-full hover:bg-slate-100 transition cursor-pointer"
-                  title="Clear search"
-                >
-                  <X size={13} />
-                </button>
+          {/* Right: Search Box & View Mode Toggle (search removed for school-settings as there is only one record) */}
+          {(resource.key !== "school-settings" || isMediaResource || isMenuResource) && (
+            <div className="flex items-center gap-2.5 shrink-0 self-stretch sm:self-auto justify-between sm:justify-end">
+              {resource.key !== "school-settings" && (
+                <div className="relative flex-1 sm:w-64 sm:flex-initial">
+                  <input
+                    type="text"
+                    value={localSearch}
+                    onChange={(e) => setLocalSearch(e.target.value)}
+                    onKeyDown={(e) => {
+                      if (e.key === "Enter") {
+                        e.preventDefault();
+                        void handleSearchSubmit();
+                      }
+                    }}
+                    placeholder={`Search ${resource.label.toLowerCase()}...`}
+                    className="w-full rounded-xl border border-slate-200 bg-white pl-9 pr-8 py-1.5 text-xs outline-none shadow-2xs transition-all focus:border-[#1a5d9c] focus:ring-1 focus:ring-[#1a5d9c]/30"
+                  />
+                  <button
+                    type="button"
+                    onClick={() => handleSearchSubmit()}
+                    className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-[#1a5d9c] transition cursor-pointer"
+                    title="Search"
+                  >
+                    <Search size={14} />
+                  </button>
+                  {localSearch && (
+                    <button
+                      type="button"
+                      onClick={handleClearSearch}
+                      className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600 p-0.5 rounded-full hover:bg-slate-100 transition cursor-pointer"
+                      title="Clear search"
+                    >
+                      <X size={13} />
+                    </button>
+                  )}
+                </div>
               )}
-            </div>
 
             {isMediaResource && (
               <div className="inline-flex items-center rounded-xl border border-blue-200 bg-blue-50/90 p-1 shrink-0">
@@ -2369,6 +2373,7 @@ export function ResourceView({
               </div>
             )}
           </div>
+          )}
         </div>
 
         {/* Content View */}
