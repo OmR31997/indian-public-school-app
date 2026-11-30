@@ -83,6 +83,9 @@ export function RecordDialog({
       if (resource.key === "gallery" && key === "eventType" && !val) {
         val = "Events";
       }
+      if (resource.key === "news" && key === "status" && !val) {
+        val = record?.isPublished === true ? "Active" : "Inactive";
+      }
       return [key, val];
     })
   );

@@ -336,6 +336,7 @@ export const RESOURCE_FILTERS: Record<string, { label: string; key: string; opti
     { label: "Role", key: "role", options: ["All", "Teacher", "Principal", "Vice Principal", "Headmaster", "Staff", "Admin"] },
   ],
   news: [
+    { label: "Status", key: "status", options: ["All", "Active", "Inactive"] },
     { label: "Category", key: "category", options: ["All", "Academic", "Sports", "Events", "General", "Announcement"] },
   ],
   pages: [
@@ -2583,14 +2584,15 @@ export function ResourceView({
                           }
 
                           if (field === "status") {
-                            const statusStr = String(item[field] || "Active");
+                            const defaultStatus = resource.key === "news" ? "Inactive" : "Active";
+                            const statusStr = String(item[field] || defaultStatus);
                             const sLower = statusStr.toLowerCase();
                             const isAct = sLower === "active" || sLower === "published" || sLower === "approved";
                             const isMid = sLower === "on leave" || sLower === "in progress" || sLower === "pending";
                             const isOff = sLower === "inactive" || sLower === "draft" || sLower === "closed" || sLower === "rejected";
 
                             const statusOptions = resource.options?.status || (
-                              resource.key === "students"
+                              resource.key === "students" || resource.key === "news"
                                 ? ["Active", "Inactive"]
                                 : resource.key === "staff"
                                 ? ["Active", "On Leave", "Inactive"]

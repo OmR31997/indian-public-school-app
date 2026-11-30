@@ -78,8 +78,9 @@ export const resources: Resource[] = [
     description: "Homepage announcements",
     icon: FileText,
     protected: true,
-    fields: ["title", "redirectUrl", "createdAt", "updatedAt"],
-    inputs: { title: "text", redirectUrl: "text", attachmentUrl: "file" },
+    fields: ["title", "redirectUrl", "status", "createdAt", "updatedAt"],
+    inputs: { title: "text", redirectUrl: "text", attachmentUrl: "file", status: "select" },
+    options: { status: ["Active", "Inactive"] },
   },
   {
     key: "gallery",
