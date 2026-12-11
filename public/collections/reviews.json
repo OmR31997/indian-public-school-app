@@ -1,5 +1,29 @@
 [
   {
+    "_id": "6ae0b6af156864124ca1c5fd",
+    "name": "Parents of Chinmayee | Grade: II",
+    "batch": "2026",
+    "rating": 5,
+    "feedback": "We chose Indian Public School for our daughter Chinmayee’s I Class and it has been a wonderful decision. She comes from a different state and environment, but the school and her teachers made her feel comfortable and welcomed from the very beginning. The teachers have been extremely supportive and helped her overcome her initial discomfort.",
+    "avatar": "https://res.cloudinary.com/ctpyyyuj/image/upload/f_auto,q_auto/ips-school/assets/Review/Anonymous.png",
+    "isApproved": true,
+    "publicId": "REV-MVQSFBN5-XQZLC",
+    "createdAt": "2026-10-27T14:35:27.282Z",
+    "updatedAt": "2026-10-27T14:37:37.781Z"
+  },
+  {
+    "_id": "6ae0b777156864124ca1c5fe",
+    "name": "Parents of Aadhrith | Grade: III",
+    "batch": "2026",
+    "rating": 5,
+    "feedback": "As parents of Aadhrith, we would like to express our heartfelt gratitude for the excellent all-round development provided by the school. The curriculum is age-appropriate and perfectly blends literature, mathematics and science. Our child comes home excited to share new knowledge, which reflects a strong eagerness to learn.",
+    "avatar": "https://res.cloudinary.com/ctpyyyuj/image/upload/f_auto,q_auto/ips-school/assets/Review/Anonymous.png",
+    "isApproved": true,
+    "publicId": "REV-MVQSJMCJ-SRDVM",
+    "createdAt": "2026-10-27T14:38:47.781Z",
+    "updatedAt": "2026-10-27T14:38:47.781Z"
+  },
+  {
     "_id": "6ae0b7af156864124ca1c5ff",
     "name": "Parents of Puneet Agrawal | Grade: IV",
     "batch": "2026",
@@ -10,6 +34,30 @@
     "publicId": "REV-MVQSKTBT-9KZB4",
     "createdAt": "2026-10-27T14:39:43.482Z",
     "updatedAt": "2026-10-27T14:39:43.482Z"
+  },
+  {
+    "_id": "6ae0b7dc156864124ca1c600",
+    "name": "Parents of Anwesha | Grade: VIII",
+    "batch": "2026",
+    "rating": 5,
+    "feedback": "We have enrolled our child Anwesha Brahma (Grade 8th) in IPS this year. We appreciate the motivating and open culture of the school. The staff is well qualified and courteous. Kids are encouraged to interact and not be afraid of their teachers. They respect their teachers and are making good progress in all areas. We are thankful to the Teaching Staff and the Management for our kids’ progress.",
+    "avatar": "https://res.cloudinary.com/ctpyyyuj/image/upload/f_auto,q_auto/ips-school/assets/Review/Anonymous.png",
+    "isApproved": true,
+    "publicId": "REV-MVQSLSD7-Z32LP",
+    "createdAt": "2026-10-27T14:40:28.892Z",
+    "updatedAt": "2026-10-27T14:40:28.892Z"
+  },
+  {
+    "_id": "6ae0b835156864124ca1c601",
+    "name": "Parents of Pratyusha Chandra |  Grade: VIII",
+    "batch": "2026",
+    "rating": 5,
+    "feedback": "We parents of Pratyusha Chandra, Class VII, feel happy to write about Indian Public School. My daughter is happy going to school. Teachers are supportive and caring. Good manners and etiquettes are also emphasised along with academic development. There has been a great change in her, and we wholeheartedly give the credit to the school for grooming her.",
+    "avatar": "https://res.cloudinary.com/ctpyyyuj/image/upload/f_auto,q_auto/ips-school/assets/Review/Anonymous.png",
+    "isApproved": true,
+    "publicId": "REV-MVQSNON9-G6TMO",
+    "createdAt": "2026-10-27T14:41:57.381Z",
+    "updatedAt": "2026-10-27T14:41:57.381Z"
   },
   {
     "_id": "6ae0b85a156864124ca1c602",
@@ -24,18 +72,6 @@
     "updatedAt": "2026-10-27T14:42:34.206Z"
   },
   {
-    "_id": "6ae0ba28156864124ca1c60a",
-    "name": "Pragati Pradhan | XII NEET",
-    "batch": "2026",
-    "rating": 5,
-    "feedback": "I, Pragati Pradhan of Std. XII (NEET Science), experienced a very wonderful and enthusiastic journey at IPS. They have provided all essential support regarding our hostel and academic needs. They maintain a peaceful and disciplined environment, which helps students focus on their studies. Immediate action is taken to resolve any particular problem. They also provide excellent sports facilities and guidance in time management. As a NEET aspirant, I have received the best coaching facilities from Aakash and IPS. It has been a very grateful journey throughout the year. I am very happy to be a part of this family. Thank you!",
-    "avatar": "https://res.cloudinary.com/ctpyyyuj/image/upload/f_auto,q_auto/ips-school/assets/Review/Anonymous.png",
-    "isApproved": true,
-    "publicId": "REV-MVQSYE26-XEFD3",
-    "createdAt": "2026-10-27T14:50:16.879Z",
-    "updatedAt": "2026-10-27T14:50:16.879Z"
-  },
-  {
     "_id": "6ae0b893156864124ca1c603",
     "name": "Parents of Mayank Kumar Pradhan | Grade: VII",
     "batch": "2026",
@@ -48,16 +84,16 @@
     "updatedAt": "2026-10-27T14:43:31.800Z"
   },
   {
-    "_id": "6ae0ba09156864124ca1c609",
-    "name": "Swastika Mahakul | XII JEE",
+    "_id": "6ae0b8b4156864124ca1c604",
+    "name": "Parents of Ayush Brahma | Grade: XI",
     "batch": "2026",
     "rating": 5,
-    "feedback": "I am grateful to my school for providing a strong academic foundation and a supportive learning environment. The dedicated teachers, well-structured curriculum, and disciplined atmosphere have helped me develop conceptual clarity, critical thinking and problem-solving skills, which are essential for my JEE preparation. The constant guidance and encouragement from my teachers have motivated me to work harder and stay focused on my goals. I will always value the lessons and experiences gained here. I am very happy to be a part of this institution. Thank you.",
+    "feedback": "We have enrolled our child Ayush Brahma (Grade 11th) in IPS this year. We appreciate the motivating and open culture of the school. The staff is well qualified and courteous. Kids are encouraged to interact and not be afraid of their teachers. They respect their teachers and are making good progress in all areas. We are thankful to the Teaching Staff and the Management for our kids’ progress.",
     "avatar": "https://res.cloudinary.com/ctpyyyuj/image/upload/f_auto,q_auto/ips-school/assets/Review/Anonymous.png",
     "isApproved": true,
-    "publicId": "REV-MVQSXQ2C-4OEZE",
-    "createdAt": "2026-10-27T14:49:45.780Z",
-    "updatedAt": "2026-10-27T14:49:45.780Z"
+    "publicId": "REV-MVQSQEPQ-PR07Q",
+    "createdAt": "2026-10-27T14:44:04.478Z",
+    "updatedAt": "2026-10-27T14:44:04.478Z"
   },
   {
     "_id": "6ae0b94c156864124ca1c605",
@@ -84,18 +120,6 @@
     "updatedAt": "2026-10-27T14:47:11.580Z"
   },
   {
-    "_id": "6ae0b8b4156864124ca1c604",
-    "name": "Parents of Ayush Brahma | Grade: XI",
-    "batch": "2026",
-    "rating": 5,
-    "feedback": "We have enrolled our child Ayush Brahma (Grade 11th) in IPS this year. We appreciate the motivating and open culture of the school. The staff is well qualified and courteous. Kids are encouraged to interact and not be afraid of their teachers. They respect their teachers and are making good progress in all areas. We are thankful to the Teaching Staff and the Management for our kids’ progress.",
-    "avatar": "https://res.cloudinary.com/ctpyyyuj/image/upload/f_auto,q_auto/ips-school/assets/Review/Anonymous.png",
-    "isApproved": true,
-    "publicId": "REV-MVQSQEPQ-PR07Q",
-    "createdAt": "2026-10-27T14:44:04.478Z",
-    "updatedAt": "2026-10-27T14:44:04.478Z"
-  },
-  {
     "_id": "6ae0b98d156864124ca1c607",
     "name": "Shrividya Nayak | Grade: X",
     "batch": "2026",
@@ -106,18 +130,6 @@
     "publicId": "REV-MVQSV2C9-PXW0G",
     "createdAt": "2026-10-27T14:47:41.722Z",
     "updatedAt": "2026-10-27T14:47:41.722Z"
-  },
-  {
-    "_id": "6ae0b7dc156864124ca1c600",
-    "name": "Parents of Anwesha | Grade: VIII",
-    "batch": "2026",
-    "rating": 5,
-    "feedback": "We have enrolled our child Anwesha Brahma (Grade 8th) in IPS this year. We appreciate the motivating and open culture of the school. The staff is well qualified and courteous. Kids are encouraged to interact and not be afraid of their teachers. They respect their teachers and are making good progress in all areas. We are thankful to the Teaching Staff and the Management for our kids’ progress.",
-    "avatar": "https://res.cloudinary.com/ctpyyyuj/image/upload/f_auto,q_auto/ips-school/assets/Review/Anonymous.png",
-    "isApproved": true,
-    "publicId": "REV-MVQSLSD7-Z32LP",
-    "createdAt": "2026-10-27T14:40:28.892Z",
-    "updatedAt": "2026-10-27T14:40:28.892Z"
   },
   {
     "_id": "6ae0b9e8156864124ca1c608",
@@ -132,39 +144,27 @@
     "updatedAt": "2026-10-27T14:49:12.577Z"
   },
   {
-    "_id": "6ae0b6af156864124ca1c5fd",
-    "name": "Parents of Chinmayee | Grade: II",
+    "_id": "6ae0ba09156864124ca1c609",
+    "name": "Swastika Mahakul | XII JEE",
     "batch": "2026",
     "rating": 5,
-    "feedback": "We chose Indian Public School for our daughter Chinmayee’s I Class and it has been a wonderful decision. She comes from a different state and environment, but the school and her teachers made her feel comfortable and welcomed from the very beginning. The teachers have been extremely supportive and helped her overcome her initial discomfort.",
+    "feedback": "I am grateful to my school for providing a strong academic foundation and a supportive learning environment. The dedicated teachers, well-structured curriculum, and disciplined atmosphere have helped me develop conceptual clarity, critical thinking and problem-solving skills, which are essential for my JEE preparation. The constant guidance and encouragement from my teachers have motivated me to work harder and stay focused on my goals. I will always value the lessons and experiences gained here. I am very happy to be a part of this institution. Thank you.",
     "avatar": "https://res.cloudinary.com/ctpyyyuj/image/upload/f_auto,q_auto/ips-school/assets/Review/Anonymous.png",
     "isApproved": true,
-    "publicId": "REV-MVQSFBN5-XQZLC",
-    "createdAt": "2026-10-27T14:35:27.282Z",
-    "updatedAt": "2026-10-27T14:37:37.781Z"
+    "publicId": "REV-MVQSXQ2C-4OEZE",
+    "createdAt": "2026-10-27T14:49:45.780Z",
+    "updatedAt": "2026-10-27T14:49:45.780Z"
   },
   {
-    "_id": "6ae0b777156864124ca1c5fe",
-    "name": "Parents of Aadhrith | Grade: III",
+    "_id": "6ae0ba28156864124ca1c60a",
+    "name": "Pragati Pradhan | XII NEET",
     "batch": "2026",
     "rating": 5,
-    "feedback": "As parents of Aadhrith, we would like to express our heartfelt gratitude for the excellent all-round development provided by the school. The curriculum is age-appropriate and perfectly blends literature, mathematics and science. Our child comes home excited to share new knowledge, which reflects a strong eagerness to learn.",
+    "feedback": "I, Pragati Pradhan of Std. XII (NEET Science), experienced a very wonderful and enthusiastic journey at IPS. They have provided all essential support regarding our hostel and academic needs. They maintain a peaceful and disciplined environment, which helps students focus on their studies. Immediate action is taken to resolve any particular problem. They also provide excellent sports facilities and guidance in time management. As a NEET aspirant, I have received the best coaching facilities from Aakash and IPS. It has been a very grateful journey throughout the year. I am very happy to be a part of this family. Thank you!",
     "avatar": "https://res.cloudinary.com/ctpyyyuj/image/upload/f_auto,q_auto/ips-school/assets/Review/Anonymous.png",
     "isApproved": true,
-    "publicId": "REV-MVQSJMCJ-SRDVM",
-    "createdAt": "2026-10-27T14:38:47.781Z",
-    "updatedAt": "2026-10-27T14:38:47.781Z"
-  },
-  {
-    "_id": "6ae0b835156864124ca1c601",
-    "name": "Parents of Pratyusha Chandra |  Grade: VIII",
-    "batch": "2026",
-    "rating": 5,
-    "feedback": "We parents of Pratyusha Chandra, Class VII, feel happy to write about Indian Public School. My daughter is happy going to school. Teachers are supportive and caring. Good manners and etiquettes are also emphasised along with academic development. There has been a great change in her, and we wholeheartedly give the credit to the school for grooming her.",
-    "avatar": "https://res.cloudinary.com/ctpyyyuj/image/upload/f_auto,q_auto/ips-school/assets/Review/Anonymous.png",
-    "isApproved": true,
-    "publicId": "REV-MVQSNON9-G6TMO",
-    "createdAt": "2026-10-27T14:41:57.381Z",
-    "updatedAt": "2026-10-27T14:41:57.381Z"
+    "publicId": "REV-MVQSYE26-XEFD3",
+    "createdAt": "2026-10-27T14:50:16.879Z",
+    "updatedAt": "2026-10-27T14:50:16.879Z"
   }
 ]

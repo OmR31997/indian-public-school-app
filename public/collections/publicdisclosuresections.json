@@ -1,51 +1,57 @@
 [
   {
-    "_id": "6b129ca79394fde142657f38",
-    "publicId": "DISC-MX8VDOQE-6722M",
-    "sectionKey": "SCHOOL_INFRASTRUCTURE",
-    "sectionTitle": "SCHOOL INFRASTRUCTURE",
-    "order": 4,
+    "_id": "6b1280dc9394fde142657f33",
+    "publicId": "DISC-MX8R5722-6GAOZ",
+    "sectionKey": "NAME_OF_THE_SCHOOL",
+    "sectionTitle": "GENERAL INFORMATION",
+    "order": 0,
     "isPublished": true,
     "items": [
       {
         "srNo": 1,
-        "title": "TOTAL CAMPUS AREA OF THE SCHOOL (IN SQ MTR)",
-        "detail": "15758",
+        "title": "NAME OF THE SCHOOL",
+        "detail": "INDIAN PUBLIC SCHOOL",
         "view": null
       },
       {
         "srNo": 2,
-        "title": "NO. & SIZE OF CLASS ROOM (IN SQ MTR)",
-        "detail": "52, 48 SQ MTR.",
+        "title": "AFFILIATION NUMBER",
+        "detail": "1530152",
         "view": null
       },
       {
         "srNo": 3,
-        "title": "NO & SIZE OF LABORATORIES INCLUDING COMP. LABS",
-        "detail": "6, 70 SQ.MTR.",
+        "title": "SCHOOL CODE",
+        "detail": "15389",
         "view": null
       },
       {
         "srNo": 4,
-        "title": "INTERNET FACILITIES (Y / N)",
-        "detail": "YES",
+        "title": "COMPLETE ADDRESS WITH PIN CODE",
+        "detail": "INDIAN PUBLIC SCHOOL, MAIN ROAD, NEAR RMC, KHETRAJPUR, DISTRTCT – SAMBAPUR, ODISHA, 768006",
         "view": null
       },
       {
         "srNo": 5,
-        "title": "NO. OF GIRLS TOILETS",
-        "detail": "24",
+        "title": "PRINCIPAL NAME & QUALIFICATION",
+        "detail": "MR. PATHAK SACHIN SUDHIR | MA, MPHIL, B.ED",
         "view": null
       },
       {
         "srNo": 6,
-        "title": "NO. OF BOYS TOILETS",
-        "detail": "24",
+        "title": "SCHOOL MAIL ID",
+        "detail": "ipssbp75@gmail.com",
+        "view": null
+      },
+      {
+        "srNo": 7,
+        "title": "CONTACT DETAILS",
+        "detail": "9438625404",
         "view": null
       }
     ],
-    "createdAt": "2026-12-04T10:57:43.287Z",
-    "updatedAt": "2026-12-05T07:25:28.334Z"
+    "createdAt": "2026-12-04T08:59:08.668Z",
+    "updatedAt": "2026-12-04T09:02:06.196Z"
   },
   {
     "_id": "6b1281a19394fde142657f34",
@@ -214,6 +220,64 @@
     "updatedAt": "2026-12-05T07:16:17.081Z"
   },
   {
+    "_id": "6b129c919394fde142657f36",
+    "publicId": "DISC-MX8VD7MF-TVOXM",
+    "sectionKey": "ACADEMICS_AND_RESULT",
+    "sectionTitle": "ACADEMICS AND RESULT",
+    "order": 2,
+    "isPublished": true,
+    "items": [
+      {
+        "srNo": 1,
+        "title": "STAFF DIRECTORY",
+        "detail": "COPIES OF THE STAFF DIRECTORY",
+        "view": {
+          "label": "VIEW",
+          "type": "PDF",
+          "url": "https://res.cloudinary.com/ctpyyyuj/image/upload/ips-school/assets/pdfs/1796318929146_STAFF_DIRECTORY.pdf",
+          "openInNewTab": true
+        }
+      },
+      {
+        "srNo": 2,
+        "title": "ANNUAL ACADEMIC CALENDAR",
+        "detail": "-",
+        "view": null
+      },
+      {
+        "srNo": 3,
+        "title": "FEE STRUCTURE OF SCHOOL",
+        "detail": "-",
+        "view": null
+      },
+      {
+        "srNo": 4,
+        "title": "LIST OF SCHOOL MANAGEMENT COMMITTEE (SMC)",
+        "detail": "-",
+        "view": null
+      },
+      {
+        "srNo": 5,
+        "title": "PARENTS TEACHERS' ASSOCIATION (PTA) MEMBERS",
+        "detail": "COPIES OF PARENTS TEACHERS' ASSOCIATION (PTA) MEMBERS",
+        "view": {
+          "label": "VIEW",
+          "type": "PDF",
+          "url": "https://res.cloudinary.com/ctpyyyuj/image/upload/ips-school/assets/pdfs/1796317816011_PARENT_TEACHERS_ASSOCIATION.pdf",
+          "openInNewTab": true
+        }
+      },
+      {
+        "srNo": 6,
+        "title": "LAST THREE YEARS RESULTS OF THE BOARD EXAMINATION AS PER APPLICABILITY",
+        "detail": "-",
+        "view": null
+      }
+    ],
+    "createdAt": "2026-12-04T10:57:21.113Z",
+    "updatedAt": "2026-12-05T07:19:58.067Z"
+  },
+  {
     "_id": "6b129c9b9394fde142657f37",
     "publicId": "DISC-MX8VDFW5-2SBQM",
     "sectionKey": "STAFF_TEACHING",
@@ -274,115 +338,51 @@
     "updatedAt": "2026-12-05T07:22:50.394Z"
   },
   {
-    "_id": "6b1280dc9394fde142657f33",
-    "publicId": "DISC-MX8R5722-6GAOZ",
-    "sectionKey": "NAME_OF_THE_SCHOOL",
-    "sectionTitle": "GENERAL INFORMATION",
-    "order": 0,
+    "_id": "6b129ca79394fde142657f38",
+    "publicId": "DISC-MX8VDOQE-6722M",
+    "sectionKey": "SCHOOL_INFRASTRUCTURE",
+    "sectionTitle": "SCHOOL INFRASTRUCTURE",
+    "order": 4,
     "isPublished": true,
     "items": [
       {
         "srNo": 1,
-        "title": "NAME OF THE SCHOOL",
-        "detail": "INDIAN PUBLIC SCHOOL",
+        "title": "TOTAL CAMPUS AREA OF THE SCHOOL (IN SQ MTR)",
+        "detail": "15758",
         "view": null
       },
       {
         "srNo": 2,
-        "title": "AFFILIATION NUMBER",
-        "detail": "1530152",
+        "title": "NO. & SIZE OF CLASS ROOM (IN SQ MTR)",
+        "detail": "52, 48 SQ MTR.",
         "view": null
       },
       {
         "srNo": 3,
-        "title": "SCHOOL CODE",
-        "detail": "15389",
+        "title": "NO & SIZE OF LABORATORIES INCLUDING COMP. LABS",
+        "detail": "6, 70 SQ.MTR.",
         "view": null
       },
       {
         "srNo": 4,
-        "title": "COMPLETE ADDRESS WITH PIN CODE",
-        "detail": "INDIAN PUBLIC SCHOOL, MAIN ROAD, NEAR RMC, KHETRAJPUR, DISTRTCT – SAMBAPUR, ODISHA, 768006",
+        "title": "INTERNET FACILITIES (Y / N)",
+        "detail": "YES",
         "view": null
       },
       {
         "srNo": 5,
-        "title": "PRINCIPAL NAME & QUALIFICATION",
-        "detail": "MR. PATHAK SACHIN SUDHIR | MA, MPHIL, B.ED",
+        "title": "NO. OF GIRLS TOILETS",
+        "detail": "24",
         "view": null
       },
       {
         "srNo": 6,
-        "title": "SCHOOL MAIL ID",
-        "detail": "ipssbp75@gmail.com",
-        "view": null
-      },
-      {
-        "srNo": 7,
-        "title": "CONTACT DETAILS",
-        "detail": "9438625404",
+        "title": "NO. OF BOYS TOILETS",
+        "detail": "24",
         "view": null
       }
     ],
-    "createdAt": "2026-12-04T08:59:08.668Z",
-    "updatedAt": "2026-12-04T09:02:06.196Z"
-  },
-  {
-    "_id": "6b129c919394fde142657f36",
-    "publicId": "DISC-MX8VD7MF-TVOXM",
-    "sectionKey": "ACADEMICS_AND_RESULT",
-    "sectionTitle": "ACADEMICS AND RESULT",
-    "order": 2,
-    "isPublished": true,
-    "items": [
-      {
-        "srNo": 1,
-        "title": "STAFF DIRECTORY",
-        "detail": "COPIES OF THE STAFF DIRECTORY",
-        "view": {
-          "label": "VIEW",
-          "type": "PDF",
-          "url": "https://res.cloudinary.com/ctpyyyuj/image/upload/ips-school/assets/pdfs/1796318929146_STAFF_DIRECTORY.pdf",
-          "openInNewTab": true
-        }
-      },
-      {
-        "srNo": 2,
-        "title": "ANNUAL ACADEMIC CALENDAR",
-        "detail": "-",
-        "view": null
-      },
-      {
-        "srNo": 3,
-        "title": "FEE STRUCTURE OF SCHOOL",
-        "detail": "-",
-        "view": null
-      },
-      {
-        "srNo": 4,
-        "title": "LIST OF SCHOOL MANAGEMENT COMMITTEE (SMC)",
-        "detail": "-",
-        "view": null
-      },
-      {
-        "srNo": 5,
-        "title": "PARENTS TEACHERS' ASSOCIATION (PTA) MEMBERS",
-        "detail": "COPIES OF PARENTS TEACHERS' ASSOCIATION (PTA) MEMBERS",
-        "view": {
-          "label": "VIEW",
-          "type": "PDF",
-          "url": "https://res.cloudinary.com/ctpyyyuj/image/upload/ips-school/assets/pdfs/1796317816011_PARENT_TEACHERS_ASSOCIATION.pdf",
-          "openInNewTab": true
-        }
-      },
-      {
-        "srNo": 6,
-        "title": "LAST THREE YEARS RESULTS OF THE BOARD EXAMINATION AS PER APPLICABILITY",
-        "detail": "-",
-        "view": null
-      }
-    ],
-    "createdAt": "2026-12-04T10:57:21.113Z",
-    "updatedAt": "2026-12-05T07:19:58.067Z"
+    "createdAt": "2026-12-04T10:57:43.287Z",
+    "updatedAt": "2026-12-05T07:25:28.334Z"
   }
 ]
